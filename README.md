@@ -39,17 +39,14 @@ flowchart TB
 
 ## Screenshots
 
-<!-- Upload screenshots to `screenshots/` using demo data and uncomment the lines below -->
-<!--
-### Dashboard & Cash Flow Analytics
+### Financial Dashboard & Cash Flow Analytics
 ![Dashboard](screenshots/Dashboard.png)
 
-### Inventory & Electronic Invoicing
-![Invoicing](screenshots/Invoicing.png)
+### Inventory, Margins & Barcode Catalog
+![Inventory](screenshots/Inventory.png)
 
-### Mobile Responsive View
-![Mobile View](screenshots/Mobile.png)
--->
+### Clients, Suppliers & Current Accounts
+![Contacts](screenshots/Contacts.png)
 
 *Demo screenshots coming soon — live platform available at [migts.com.ar](https://migts.com.ar).*
 
